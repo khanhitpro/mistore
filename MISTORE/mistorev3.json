@@ -18,14 +18,14 @@
           ]
         },
         {
-          "name": "FPT PLAY",
-          "versionName": "29T9",
+          "name": "⚽ FPT PLAY MINILED",
+          "versionName": "Mod xiaomi 7.35.26",
           "type": "Truyền hình trực tuyến",
-          "logo": "https://raw.githubusercontent.com/khanhitpro/LOGO/main/ICON.png",
-          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/FPTPLAY30T9.apk",
-          "note": "Truyền hình và giải trí bản quyền nhà mạng FPT Telecom.",
+          "logo": "https://khoappxiaomi.storetv.workers.dev/logo/ICON.png",
+          "linkDownload": "https://khoappxiaomi.storetv.workers.dev/apk/FPTPLAY14_16T12.apk",
+          "note": "FPT Play tối ưu hiển thị cho dòng TV MiniLED, xem Ngoại Hạng Anh và thể thao đỉnh cao.",
           "preview": [
-            "https://raw.githubusercontent.com/khanhitpro/LOGO/main/FPT.png"
+            "https://khoappxiaomi.storetv.workers.dev/logo/FPT.jpg"
           ]
         },
         {
